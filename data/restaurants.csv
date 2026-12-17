@@ -1,0 +1,136 @@
+restaurant_id,restaurant_name,city_id,cuisine,rating,cost_for_two,onboarded_on
+1,Dosa Corner,1,Pizza,4.4,520,2024-01-20
+2,Sweet Dosa,1,Pizza,3.9,530,2023-04-11
+3,Biryani Bite,1,North Indian,4.2,220,2023-01-29
+4,Express Dosa,1,Pizza,4.0,820,2023-07-18
+5,Bite Spice,1,Desserts,3.7,510,2024-10-16
+6,House Tadka,1,Chinese,3.0,380,2023-02-01
+7,Biryani Junction,1,Pizza,4.1,690,2023-04-29
+8,Wok Junction,1,Desserts,4.2,530,2023-03-30
+9,House Curry,1,Pizza,3.2,370,2023-11-28
+10,House Junction,1,Pizza,4.3,840,2024-04-12
+11,Dosa Hub,1,Chinese,3.3,190,2023-12-06
+12,Point Sweet,1,Desserts,4.3,260,2024-07-11
+13,Point Grill,1,Pizza,4.2,490,2024-01-05
+14,Junction Wok,1,North Indian,4.2,520,2023-10-10
+15,Curry Hub,1,Pizza,3.9,500,2024-09-30
+16,Hub Junction,1,Pizza,3.8,660,2023-06-07
+17,Bowl Masala,1,Pizza,3.7,260,2024-08-10
+18,Tandoor Bite,1,Chinese,4.0,260,2023-08-07
+19,House Hub,1,South Indian,4.2,250,2023-04-07
+20,Kitchen Bite,1,Pizza,3.9,940,2023-06-26
+21,Sweet Masala,1,Desserts,4.0,170,2024-10-05
+22,Tadka Wok,1,Biryani,4.8,460,2023-08-23
+23,House Slice,1,Pizza,4.4,420,2024-03-04
+24,Sweet Spice,1,Biryani,4.2,750,2023-12-28
+25,Express Tadka,1,Fast Food,3.7,220,2023-03-10
+26,Grill Express,1,South Indian,4.3,230,2024-03-13
+27,Point Kitchen,1,Pizza,3.9,710,2023-09-12
+28,Point Wok,1,Desserts,4.2,220,2023-04-27
+29,Sweet Wok,2,Biryani,3.8,530,2023-03-16
+30,Slice Curry,2,North Indian,4.0,360,2024-09-20
+31,Spice Hub,2,North Indian,4.4,490,2023-12-11
+32,Grill Sweet,2,Desserts,4.4,400,2024-09-13
+33,Bite Tandoor,2,Biryani,3.7,490,2023-10-18
+34,Curry Masala,2,Pizza,3.6,390,2023-10-11
+35,Tandoor Tadka,2,Chinese,4.4,500,2024-08-20
+36,Junction Wok,2,Chinese,4.1,450,2024-10-06
+37,Tadka Kitchen,2,North Indian,4.1,610,2023-10-22
+38,Biryani Express,2,North Indian,4.0,400,2024-07-10
+39,Dosa Curry,2,Biryani,4.4,760,2024-06-15
+40,Wok Junction,2,North Indian,4.4,540,2023-11-11
+41,Tadka Curry,2,North Indian,4.0,190,2024-10-01
+42,Masala Grill,2,Desserts,4.5,390,2023-02-16
+43,Spice Grill,2,North Indian,3.9,280,2024-01-17
+44,Masala Point,2,Pizza,4.4,510,2023-05-18
+45,Point Sweet,2,Desserts,4.0,490,2024-04-26
+46,Bite Sweet,2,South Indian,4.5,280,2023-04-22
+47,Curry Wok,2,Chinese,4.2,280,2023-02-28
+48,Express Junction,2,Chinese,4.2,230,2024-10-27
+49,Tandoor Express,2,Fast Food,4.1,420,2023-10-26
+50,Spice Tandoor,2,Chinese,3.9,530,2023-05-20
+51,Bite Tadka,2,North Indian,4.2,600,2024-10-08
+52,Wok Dosa,2,North Indian,3.8,650,2023-01-10
+53,Bite Wok,2,South Indian,3.3,270,2023-06-02
+54,Junction Tandoor,2,North Indian,4.1,290,2024-11-05
+55,Wok Biryani,2,Pizza,4.3,720,2023-05-09
+56,Hub Kitchen,3,Biryani,4.1,520,2023-06-21
+57,Junction Bite,3,Biryani,3.8,360,2023-11-18
+58,Slice Hub,3,Desserts,3.8,310,2024-01-12
+59,Tandoor Slice,3,Chinese,3.6,430,2023-02-18
+60,Masala Grill,3,Desserts,3.3,500,2023-05-22
+61,Corner Express,3,Pizza,3.2,720,2024-02-10
+62,Masala House,3,Desserts,4.5,170,2023-05-03
+63,Slice Biryani,3,Biryani,3.7,300,2023-01-20
+64,Spice Curry,3,Fast Food,3.7,160,2023-11-15
+65,Grill Masala,3,Fast Food,4.0,300,2023-03-14
+66,Hub Bite,3,Fast Food,4.0,330,2023-12-13
+67,Wok Junction,3,Fast Food,3.9,350,2024-10-29
+68,Junction Curry,3,Biryani,3.7,350,2023-05-03
+69,House Slice,3,North Indian,3.9,450,2024-10-19
+70,Biryani Wok,3,Desserts,3.9,410,2023-08-08
+71,Slice Express,3,Biryani,3.8,520,2023-10-17
+72,Bite Slice,3,Desserts,4.1,190,2024-10-15
+73,Tandoor Kitchen,3,Fast Food,4.5,340,2023-05-27
+74,Biryani Kitchen,3,North Indian,4.1,560,2024-08-30
+75,Wok Grill,3,Chinese,3.8,280,2024-11-24
+76,Express Hub,3,Pizza,4.9,310,2023-11-11
+77,Grill Junction,3,South Indian,3.7,350,2023-09-10
+78,Curry Tandoor,3,Fast Food,3.3,420,2023-09-21
+79,Bite Grill,3,North Indian,3.8,340,2023-10-03
+80,Tadka House,3,Desserts,4.1,160,2024-10-26
+81,Express Slice,3,Desserts,3.6,170,2024-11-23
+82,Express Hub,4,Biryani,4.0,560,2023-04-27
+83,Grill Kitchen,4,Fast Food,3.7,250,2024-04-10
+84,Tadka Spice,4,South Indian,3.9,250,2023-04-10
+85,Hub Wok,4,Chinese,3.9,310,2024-01-21
+86,Kitchen Point,4,Fast Food,3.7,360,2024-05-20
+87,Bite Tandoor,4,Pizza,3.8,250,2023-02-22
+88,Hub Tandoor,4,Chinese,3.9,220,2023-08-24
+89,Junction Curry,4,North Indian,3.6,430,2023-12-26
+90,House Wok,4,Desserts,4.6,280,2023-05-17
+91,Curry Bite,4,Chinese,3.6,570,2024-02-11
+92,Junction Bite,4,Fast Food,4.2,250,2024-05-20
+93,Curry Hub,4,Chinese,4.8,480,2024-06-02
+94,Bowl Curry,4,South Indian,3.9,220,2024-03-08
+95,Junction Tandoor,4,Chinese,3.8,460,2024-04-07
+96,Point Bowl,4,South Indian,4.1,220,2023-07-06
+97,Tandoor Junction,4,Desserts,3.9,250,2023-06-30
+98,Grill Express,4,Pizza,4.0,910,2024-07-04
+99,Masala Corner,4,Biryani,4.1,400,2023-04-18
+100,Grill Bowl,4,Pizza,3.7,700,2024-10-07
+101,Hub Grill,4,Biryani,4.3,490,2023-09-04
+102,Masala House,4,Chinese,4.3,420,2023-12-30
+103,Corner Tadka,4,North Indian,4.3,260,2024-08-29
+104,Sweet Kitchen,5,North Indian,4.6,490,2024-07-28
+105,Dosa Wok,5,Desserts,3.9,370,2023-01-10
+106,Spice Junction,5,North Indian,4.0,270,2024-08-21
+107,Bowl House,5,South Indian,4.2,110,2023-09-08
+108,Corner Tadka,5,Pizza,4.3,490,2023-08-05
+109,Tadka Spice,5,Biryani,4.1,300,2023-12-12
+110,Point Masala,5,South Indian,4.4,210,2024-03-25
+111,Curry Tadka,5,Pizza,4.5,690,2024-02-12
+112,Kitchen Sweet,5,Biryani,4.5,530,2023-04-14
+113,Junction House,5,South Indian,3.6,200,2024-09-10
+114,Kitchen Slice,5,Pizza,4.3,640,2024-02-14
+115,Corner Hub,5,North Indian,4.4,670,2023-03-07
+116,Biryani Grill,5,South Indian,4.1,150,2024-11-20
+117,Bowl Grill,5,Biryani,4.6,310,2023-09-06
+118,Tadka Corner,5,South Indian,3.4,120,2024-05-12
+119,Kitchen Corner,5,Desserts,4.0,460,2023-01-03
+120,Dosa House,5,South Indian,3.4,270,2023-04-30
+121,Sweet Tandoor,6,Desserts,3.8,420,2024-11-12
+122,Tandoor Corner,6,North Indian,4.3,450,2024-05-03
+123,House Dosa,6,North Indian,3.8,200,2024-05-11
+124,Bowl Corner,6,Fast Food,3.9,310,2023-05-27
+125,Biryani Dosa,6,Chinese,4.0,500,2024-03-19
+126,Kitchen Spice,6,South Indian,4.1,210,2024-02-15
+127,Grill Point,6,North Indian,3.5,280,2023-04-04
+128,Biryani Curry,6,Chinese,3.8,510,2024-09-27
+129,Bite Sweet,6,North Indian,3.8,490,2023-06-20
+130,Junction Grill,6,Fast Food,3.9,340,2024-08-31
+131,Spice Tandoor,6,Biryani,4.0,330,2024-05-02
+132,House Masala,6,Chinese,3.7,230,2023-06-30
+133,Corner Grill,6,Fast Food,3.4,430,2023-10-16
+134,Slice Junction,6,North Indian,4.2,640,2023-04-01
+135,Junction Masala,6,South Indian,4.2,280,2024-02-23

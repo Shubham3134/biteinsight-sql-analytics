@@ -1,0 +1,666 @@
+item_id,restaurant_id,item_name,category,is_veg,price
+1,1,Pepperoni Pizza,Main,0,360
+2,1,Pasta Alfredo,Main,1,400
+3,1,Farmhouse Pizza,Main,1,510
+4,1,Garlic Bread,Side,1,180
+5,2,Pasta Alfredo,Main,1,440
+6,2,Choco Lava Cake,Dessert,1,460
+7,2,Margherita Pizza,Main,1,440
+8,2,Farmhouse Pizza,Main,1,260
+9,3,Dal Makhani,Main,1,130
+10,3,Butter Naan,Side,1,350
+11,3,Chole Bhature,Main,1,340
+12,3,Kadai Paneer,Main,1,330
+13,3,Jeera Rice,Side,1,150
+14,3,Paneer Butter Masala,Main,1,370
+15,4,Choco Lava Cake,Dessert,1,180
+16,4,Garlic Bread,Side,1,480
+17,4,Pepperoni Pizza,Main,0,290
+18,4,Pasta Alfredo,Main,1,370
+19,5,Kulfi,Dessert,1,290
+20,5,Brownie,Dessert,1,210
+21,5,Cheesecake,Dessert,1,270
+22,5,Ice Cream Tub,Dessert,1,230
+23,5,Gulab Jamun,Dessert,1,110
+24,5,Rasmalai,Dessert,1,210
+25,6,Chilli Chicken,Main,0,280
+26,6,Fried Rice,Main,1,250
+27,6,Manchurian,Main,1,140
+28,6,Veg Hakka Noodles,Main,1,220
+29,6,Spring Rolls,Main,1,250
+30,7,Pepperoni Pizza,Main,0,460
+31,7,Pasta Alfredo,Main,1,360
+32,7,Choco Lava Cake,Dessert,1,270
+33,7,Garlic Bread,Side,1,240
+34,7,Farmhouse Pizza,Main,1,220
+35,7,Margherita Pizza,Main,1,160
+36,8,Kulfi,Dessert,1,160
+37,8,Rasmalai,Dessert,1,190
+38,8,Ice Cream Tub,Dessert,1,180
+39,8,Cheesecake,Dessert,1,250
+40,8,Brownie,Dessert,1,70
+41,9,Pepperoni Pizza,Main,0,230
+42,9,Garlic Bread,Side,1,360
+43,9,Farmhouse Pizza,Main,1,160
+44,9,Pasta Alfredo,Main,1,400
+45,9,Margherita Pizza,Main,1,270
+46,10,Choco Lava Cake,Dessert,1,510
+47,10,Farmhouse Pizza,Main,1,170
+48,10,Pepperoni Pizza,Main,0,370
+49,10,Garlic Bread,Side,1,250
+50,10,Pasta Alfredo,Main,1,490
+51,11,Veg Hakka Noodles,Main,1,170
+52,11,Manchurian,Main,1,290
+53,11,Chilli Chicken,Main,0,310
+54,11,Spring Rolls,Main,1,290
+55,11,Momos,Main,1,260
+56,11,Fried Rice,Main,1,260
+57,12,Gulab Jamun,Dessert,1,210
+58,12,Ice Cream Tub,Dessert,1,70
+59,12,Brownie,Dessert,1,260
+60,12,Kulfi,Dessert,1,210
+61,12,Cheesecake,Dessert,1,210
+62,13,Margherita Pizza,Main,1,310
+63,13,Pasta Alfredo,Main,1,330
+64,13,Choco Lava Cake,Dessert,1,400
+65,13,Farmhouse Pizza,Main,1,420
+66,13,Pepperoni Pizza,Main,0,430
+67,13,Garlic Bread,Side,1,160
+68,14,Kadai Paneer,Main,1,280
+69,14,Chole Bhature,Main,1,240
+70,14,Butter Naan,Side,1,220
+71,14,Paneer Butter Masala,Main,1,280
+72,14,Dal Makhani,Main,1,370
+73,14,Jeera Rice,Side,1,140
+74,15,Margherita Pizza,Main,1,200
+75,15,Choco Lava Cake,Dessert,1,400
+76,15,Pasta Alfredo,Main,1,240
+77,15,Garlic Bread,Side,1,260
+78,16,Pepperoni Pizza,Main,0,300
+79,16,Garlic Bread,Side,1,200
+80,16,Margherita Pizza,Main,1,510
+81,16,Choco Lava Cake,Dessert,1,530
+82,16,Farmhouse Pizza,Main,1,390
+83,16,Pasta Alfredo,Main,1,380
+84,17,Pepperoni Pizza,Main,0,390
+85,17,Garlic Bread,Side,1,390
+86,17,Farmhouse Pizza,Main,1,520
+87,17,Pasta Alfredo,Main,1,420
+88,18,Fried Rice,Main,1,260
+89,18,Momos,Main,1,250
+90,18,Veg Hakka Noodles,Main,1,260
+91,18,Manchurian,Main,1,290
+92,18,Chilli Chicken,Main,0,130
+93,18,Spring Rolls,Main,1,270
+94,19,Uttapam,Main,1,170
+95,19,Pongal,Main,1,150
+96,19,Filter Coffee,Beverage,1,70
+97,19,Masala Dosa,Main,1,120
+98,20,Farmhouse Pizza,Main,1,180
+99,20,Pepperoni Pizza,Main,0,250
+100,20,Margherita Pizza,Main,1,450
+101,20,Choco Lava Cake,Dessert,1,490
+102,21,Brownie,Dessert,1,190
+103,21,Rasmalai,Dessert,1,150
+104,21,Gulab Jamun,Dessert,1,180
+105,21,Kulfi,Dessert,1,210
+106,21,Ice Cream Tub,Dessert,1,150
+107,21,Cheesecake,Dessert,1,140
+108,22,Egg Biryani,Main,0,260
+109,22,Chicken Biryani,Main,0,200
+110,22,Raita,Side,1,290
+111,22,Veg Biryani,Main,1,270
+112,22,Chicken 65,Main,0,160
+113,23,Pasta Alfredo,Main,1,200
+114,23,Pepperoni Pizza,Main,0,370
+115,23,Choco Lava Cake,Dessert,1,230
+116,23,Farmhouse Pizza,Main,1,480
+117,24,Raita,Side,1,400
+118,24,Egg Biryani,Main,0,370
+119,24,Chicken 65,Main,0,420
+120,24,Veg Biryani,Main,1,280
+121,25,French Fries,Side,1,190
+122,25,Cold Coffee,Beverage,1,90
+123,25,Sandwich,Main,1,160
+124,25,Wrap,Main,1,150
+125,25,Chicken Burger,Main,0,160
+126,25,Veg Burger,Main,1,150
+127,26,Masala Dosa,Main,1,190
+128,26,Uttapam,Main,1,160
+129,26,Pongal,Main,1,140
+130,26,Rava Dosa,Main,1,200
+131,26,Filter Coffee,Beverage,1,80
+132,27,Pasta Alfredo,Main,1,330
+133,27,Choco Lava Cake,Dessert,1,260
+134,27,Pepperoni Pizza,Main,0,550
+135,27,Farmhouse Pizza,Main,1,220
+136,28,Brownie,Dessert,1,210
+137,28,Rasmalai,Dessert,1,270
+138,28,Kulfi,Dessert,1,170
+139,28,Ice Cream Tub,Dessert,1,100
+140,29,Chicken Biryani,Main,0,390
+141,29,Egg Biryani,Main,0,210
+142,29,Raita,Side,1,360
+143,29,Mutton Biryani,Main,0,390
+144,29,Chicken 65,Main,0,250
+145,29,Veg Biryani,Main,1,410
+146,30,Kadai Paneer,Main,1,190
+147,30,Butter Naan,Side,1,170
+148,30,Jeera Rice,Side,1,280
+149,30,Dal Makhani,Main,1,280
+150,31,Chole Bhature,Main,1,290
+151,31,Dal Makhani,Main,1,120
+152,31,Jeera Rice,Side,1,250
+153,31,Kadai Paneer,Main,1,120
+154,31,Paneer Butter Masala,Main,1,190
+155,32,Rasmalai,Dessert,1,240
+156,32,Brownie,Dessert,1,110
+157,32,Gulab Jamun,Dessert,1,110
+158,32,Cheesecake,Dessert,1,210
+159,33,Mutton Biryani,Main,0,430
+160,33,Raita,Side,1,190
+161,33,Egg Biryani,Main,0,290
+162,33,Chicken 65,Main,0,240
+163,33,Chicken Biryani,Main,0,400
+164,34,Pasta Alfredo,Main,1,310
+165,34,Garlic Bread,Side,1,460
+166,34,Choco Lava Cake,Dessert,1,180
+167,34,Margherita Pizza,Main,1,480
+168,35,Chilli Chicken,Main,0,320
+169,35,Momos,Main,1,200
+170,35,Fried Rice,Main,1,130
+171,35,Veg Hakka Noodles,Main,1,170
+172,35,Manchurian,Main,1,210
+173,36,Momos,Main,1,150
+174,36,Manchurian,Main,1,190
+175,36,Fried Rice,Main,1,310
+176,36,Spring Rolls,Main,1,230
+177,37,Chole Bhature,Main,1,350
+178,37,Paneer Butter Masala,Main,1,280
+179,37,Dal Makhani,Main,1,160
+180,37,Jeera Rice,Side,1,350
+181,37,Kadai Paneer,Main,1,140
+182,37,Butter Naan,Side,1,230
+183,38,Dal Makhani,Main,1,240
+184,38,Chole Bhature,Main,1,260
+185,38,Kadai Paneer,Main,1,350
+186,38,Jeera Rice,Side,1,200
+187,39,Raita,Side,1,370
+188,39,Veg Biryani,Main,1,430
+189,39,Chicken 65,Main,0,200
+190,39,Chicken Biryani,Main,0,330
+191,39,Mutton Biryani,Main,0,220
+192,40,Butter Naan,Side,1,200
+193,40,Chole Bhature,Main,1,230
+194,40,Paneer Butter Masala,Main,1,150
+195,40,Kadai Paneer,Main,1,270
+196,40,Jeera Rice,Side,1,240
+197,40,Dal Makhani,Main,1,230
+198,41,Kadai Paneer,Main,1,230
+199,41,Paneer Butter Masala,Main,1,230
+200,41,Dal Makhani,Main,1,340
+201,41,Jeera Rice,Side,1,230
+202,41,Chole Bhature,Main,1,180
+203,41,Butter Naan,Side,1,250
+204,42,Gulab Jamun,Dessert,1,120
+205,42,Ice Cream Tub,Dessert,1,270
+206,42,Cheesecake,Dessert,1,170
+207,42,Rasmalai,Dessert,1,100
+208,43,Paneer Butter Masala,Main,1,210
+209,43,Kadai Paneer,Main,1,270
+210,43,Chole Bhature,Main,1,130
+211,43,Dal Makhani,Main,1,190
+212,43,Butter Naan,Side,1,270
+213,43,Jeera Rice,Side,1,230
+214,44,Pepperoni Pizza,Main,0,400
+215,44,Garlic Bread,Side,1,270
+216,44,Margherita Pizza,Main,1,370
+217,44,Farmhouse Pizza,Main,1,520
+218,45,Brownie,Dessert,1,260
+219,45,Cheesecake,Dessert,1,100
+220,45,Rasmalai,Dessert,1,260
+221,45,Gulab Jamun,Dessert,1,180
+222,46,Idli Vada,Main,1,100
+223,46,Rava Dosa,Main,1,210
+224,46,Uttapam,Main,1,100
+225,46,Pongal,Main,1,120
+226,46,Filter Coffee,Beverage,1,80
+227,47,Momos,Main,1,230
+228,47,Manchurian,Main,1,190
+229,47,Veg Hakka Noodles,Main,1,260
+230,47,Fried Rice,Main,1,310
+231,48,Veg Hakka Noodles,Main,1,310
+232,48,Fried Rice,Main,1,180
+233,48,Momos,Main,1,260
+234,48,Manchurian,Main,1,240
+235,49,Veg Burger,Main,1,100
+236,49,Wrap,Main,1,160
+237,49,Cold Coffee,Beverage,1,190
+238,49,Sandwich,Main,1,120
+239,49,Chicken Burger,Main,0,110
+240,50,Manchurian,Main,1,160
+241,50,Chilli Chicken,Main,0,300
+242,50,Spring Rolls,Main,1,220
+243,50,Fried Rice,Main,1,310
+244,51,Kadai Paneer,Main,1,130
+245,51,Jeera Rice,Side,1,120
+246,51,Chole Bhature,Main,1,370
+247,51,Dal Makhani,Main,1,180
+248,52,Dal Makhani,Main,1,220
+249,52,Kadai Paneer,Main,1,350
+250,52,Jeera Rice,Side,1,170
+251,52,Chole Bhature,Main,1,300
+252,53,Idli Vada,Main,1,110
+253,53,Masala Dosa,Main,1,200
+254,53,Pongal,Main,1,130
+255,53,Rava Dosa,Main,1,190
+256,53,Uttapam,Main,1,60
+257,54,Dal Makhani,Main,1,190
+258,54,Butter Naan,Side,1,190
+259,54,Jeera Rice,Side,1,230
+260,54,Kadai Paneer,Main,1,130
+261,55,Pepperoni Pizza,Main,0,180
+262,55,Choco Lava Cake,Dessert,1,440
+263,55,Farmhouse Pizza,Main,1,220
+264,55,Margherita Pizza,Main,1,520
+265,55,Pasta Alfredo,Main,1,440
+266,55,Garlic Bread,Side,1,360
+267,56,Egg Biryani,Main,0,360
+268,56,Raita,Side,1,380
+269,56,Mutton Biryani,Main,0,230
+270,56,Veg Biryani,Main,1,380
+271,56,Chicken Biryani,Main,0,180
+272,56,Chicken 65,Main,0,420
+273,57,Mutton Biryani,Main,0,250
+274,57,Chicken Biryani,Main,0,190
+275,57,Chicken 65,Main,0,320
+276,57,Veg Biryani,Main,1,370
+277,57,Raita,Side,1,190
+278,58,Brownie,Dessert,1,270
+279,58,Cheesecake,Dessert,1,150
+280,58,Kulfi,Dessert,1,290
+281,58,Gulab Jamun,Dessert,1,290
+282,58,Rasmalai,Dessert,1,160
+283,58,Ice Cream Tub,Dessert,1,120
+284,59,Veg Hakka Noodles,Main,1,250
+285,59,Chilli Chicken,Main,0,290
+286,59,Manchurian,Main,1,190
+287,59,Momos,Main,1,270
+288,60,Gulab Jamun,Dessert,1,170
+289,60,Cheesecake,Dessert,1,90
+290,60,Kulfi,Dessert,1,260
+291,60,Brownie,Dessert,1,150
+292,60,Ice Cream Tub,Dessert,1,260
+293,60,Rasmalai,Dessert,1,120
+294,61,Pasta Alfredo,Main,1,500
+295,61,Choco Lava Cake,Dessert,1,170
+296,61,Pepperoni Pizza,Main,0,410
+297,61,Margherita Pizza,Main,1,340
+298,61,Garlic Bread,Side,1,310
+299,61,Farmhouse Pizza,Main,1,470
+300,62,Kulfi,Dessert,1,210
+301,62,Gulab Jamun,Dessert,1,290
+302,62,Brownie,Dessert,1,290
+303,62,Ice Cream Tub,Dessert,1,100
+304,62,Cheesecake,Dessert,1,180
+305,62,Rasmalai,Dessert,1,210
+306,63,Veg Biryani,Main,1,390
+307,63,Egg Biryani,Main,0,380
+308,63,Chicken 65,Main,0,180
+309,63,Raita,Side,1,240
+310,63,Mutton Biryani,Main,0,310
+311,64,Sandwich,Main,1,160
+312,64,Wrap,Main,1,170
+313,64,Chicken Burger,Main,0,230
+314,64,French Fries,Side,1,110
+315,64,Cold Coffee,Beverage,1,160
+316,65,Veg Burger,Main,1,160
+317,65,Chicken Burger,Main,0,110
+318,65,Wrap,Main,1,210
+319,65,Cold Coffee,Beverage,1,210
+320,65,Sandwich,Main,1,210
+321,66,Wrap,Main,1,230
+322,66,French Fries,Side,1,250
+323,66,Veg Burger,Main,1,160
+324,66,Sandwich,Main,1,110
+325,67,Wrap,Main,1,140
+326,67,French Fries,Side,1,140
+327,67,Cold Coffee,Beverage,1,170
+328,67,Veg Burger,Main,1,110
+329,67,Chicken Burger,Main,0,160
+330,68,Raita,Side,1,350
+331,68,Egg Biryani,Main,0,260
+332,68,Mutton Biryani,Main,0,160
+333,68,Veg Biryani,Main,1,200
+334,68,Chicken 65,Main,0,250
+335,68,Chicken Biryani,Main,0,220
+336,69,Paneer Butter Masala,Main,1,220
+337,69,Butter Naan,Side,1,220
+338,69,Chole Bhature,Main,1,280
+339,69,Dal Makhani,Main,1,280
+340,69,Jeera Rice,Side,1,230
+341,70,Ice Cream Tub,Dessert,1,130
+342,70,Cheesecake,Dessert,1,80
+343,70,Rasmalai,Dessert,1,110
+344,70,Gulab Jamun,Dessert,1,150
+345,70,Kulfi,Dessert,1,100
+346,70,Brownie,Dessert,1,100
+347,71,Egg Biryani,Main,0,190
+348,71,Chicken 65,Main,0,220
+349,71,Chicken Biryani,Main,0,210
+350,71,Raita,Side,1,420
+351,71,Mutton Biryani,Main,0,160
+352,71,Veg Biryani,Main,1,420
+353,72,Kulfi,Dessert,1,90
+354,72,Brownie,Dessert,1,140
+355,72,Cheesecake,Dessert,1,250
+356,72,Ice Cream Tub,Dessert,1,140
+357,72,Rasmalai,Dessert,1,150
+358,73,Sandwich,Main,1,130
+359,73,French Fries,Side,1,220
+360,73,Cold Coffee,Beverage,1,240
+361,73,Chicken Burger,Main,0,190
+362,73,Wrap,Main,1,150
+363,74,Butter Naan,Side,1,250
+364,74,Chole Bhature,Main,1,300
+365,74,Kadai Paneer,Main,1,180
+366,74,Paneer Butter Masala,Main,1,230
+367,75,Chilli Chicken,Main,0,250
+368,75,Momos,Main,1,190
+369,75,Manchurian,Main,1,320
+370,75,Veg Hakka Noodles,Main,1,150
+371,76,Margherita Pizza,Main,1,490
+372,76,Choco Lava Cake,Dessert,1,180
+373,76,Pepperoni Pizza,Main,0,380
+374,76,Pasta Alfredo,Main,1,150
+375,76,Farmhouse Pizza,Main,1,280
+376,77,Uttapam,Main,1,120
+377,77,Masala Dosa,Main,1,170
+378,77,Filter Coffee,Beverage,1,120
+379,77,Pongal,Main,1,90
+380,77,Idli Vada,Main,1,70
+381,77,Rava Dosa,Main,1,130
+382,78,Cold Coffee,Beverage,1,110
+383,78,Chicken Burger,Main,0,240
+384,78,Wrap,Main,1,200
+385,78,Sandwich,Main,1,130
+386,78,Veg Burger,Main,1,200
+387,79,Kadai Paneer,Main,1,340
+388,79,Chole Bhature,Main,1,240
+389,79,Paneer Butter Masala,Main,1,380
+390,79,Dal Makhani,Main,1,360
+391,80,Kulfi,Dessert,1,100
+392,80,Ice Cream Tub,Dessert,1,300
+393,80,Rasmalai,Dessert,1,220
+394,80,Gulab Jamun,Dessert,1,160
+395,80,Cheesecake,Dessert,1,210
+396,80,Brownie,Dessert,1,190
+397,81,Rasmalai,Dessert,1,250
+398,81,Cheesecake,Dessert,1,90
+399,81,Gulab Jamun,Dessert,1,210
+400,81,Ice Cream Tub,Dessert,1,290
+401,81,Kulfi,Dessert,1,260
+402,82,Chicken 65,Main,0,210
+403,82,Chicken Biryani,Main,0,360
+404,82,Veg Biryani,Main,1,180
+405,82,Raita,Side,1,330
+406,83,Chicken Burger,Main,0,80
+407,83,Veg Burger,Main,1,130
+408,83,Sandwich,Main,1,130
+409,83,Cold Coffee,Beverage,1,210
+410,83,Wrap,Main,1,250
+411,84,Uttapam,Main,1,90
+412,84,Filter Coffee,Beverage,1,150
+413,84,Rava Dosa,Main,1,130
+414,84,Idli Vada,Main,1,130
+415,84,Masala Dosa,Main,1,210
+416,85,Fried Rice,Main,1,180
+417,85,Spring Rolls,Main,1,220
+418,85,Manchurian,Main,1,150
+419,85,Momos,Main,1,200
+420,85,Veg Hakka Noodles,Main,1,160
+421,85,Chilli Chicken,Main,0,290
+422,86,Veg Burger,Main,1,200
+423,86,Wrap,Main,1,250
+424,86,Sandwich,Main,1,170
+425,86,Chicken Burger,Main,0,180
+426,86,French Fries,Side,1,210
+427,87,Margherita Pizza,Main,1,340
+428,87,Farmhouse Pizza,Main,1,310
+429,87,Choco Lava Cake,Dessert,1,250
+430,87,Pepperoni Pizza,Main,0,170
+431,88,Momos,Main,1,110
+432,88,Fried Rice,Main,1,110
+433,88,Chilli Chicken,Main,0,300
+434,88,Manchurian,Main,1,250
+435,88,Veg Hakka Noodles,Main,1,120
+436,88,Spring Rolls,Main,1,300
+437,89,Chole Bhature,Main,1,140
+438,89,Dal Makhani,Main,1,130
+439,89,Paneer Butter Masala,Main,1,230
+440,89,Butter Naan,Side,1,370
+441,89,Kadai Paneer,Main,1,140
+442,89,Jeera Rice,Side,1,200
+443,90,Rasmalai,Dessert,1,70
+444,90,Kulfi,Dessert,1,160
+445,90,Cheesecake,Dessert,1,80
+446,90,Gulab Jamun,Dessert,1,220
+447,90,Brownie,Dessert,1,90
+448,90,Ice Cream Tub,Dessert,1,260
+449,91,Manchurian,Main,1,300
+450,91,Momos,Main,1,150
+451,91,Fried Rice,Main,1,280
+452,91,Spring Rolls,Main,1,290
+453,91,Veg Hakka Noodles,Main,1,160
+454,91,Chilli Chicken,Main,0,190
+455,92,French Fries,Side,1,170
+456,92,Chicken Burger,Main,0,210
+457,92,Veg Burger,Main,1,190
+458,92,Cold Coffee,Beverage,1,250
+459,93,Momos,Main,1,310
+460,93,Veg Hakka Noodles,Main,1,310
+461,93,Chilli Chicken,Main,0,240
+462,93,Fried Rice,Main,1,180
+463,93,Spring Rolls,Main,1,170
+464,94,Pongal,Main,1,210
+465,94,Masala Dosa,Main,1,200
+466,94,Rava Dosa,Main,1,220
+467,94,Filter Coffee,Beverage,1,170
+468,95,Momos,Main,1,160
+469,95,Chilli Chicken,Main,0,310
+470,95,Manchurian,Main,1,280
+471,95,Veg Hakka Noodles,Main,1,260
+472,96,Filter Coffee,Beverage,1,170
+473,96,Masala Dosa,Main,1,130
+474,96,Rava Dosa,Main,1,70
+475,96,Pongal,Main,1,210
+476,97,Gulab Jamun,Dessert,1,210
+477,97,Kulfi,Dessert,1,250
+478,97,Brownie,Dessert,1,290
+479,97,Ice Cream Tub,Dessert,1,210
+480,97,Rasmalai,Dessert,1,160
+481,98,Pepperoni Pizza,Main,0,470
+482,98,Pasta Alfredo,Main,1,170
+483,98,Margherita Pizza,Main,1,540
+484,98,Farmhouse Pizza,Main,1,520
+485,98,Choco Lava Cake,Dessert,1,520
+486,98,Garlic Bread,Side,1,260
+487,99,Egg Biryani,Main,0,360
+488,99,Chicken 65,Main,0,300
+489,99,Mutton Biryani,Main,0,400
+490,99,Veg Biryani,Main,1,420
+491,99,Chicken Biryani,Main,0,340
+492,99,Raita,Side,1,190
+493,100,Pepperoni Pizza,Main,0,240
+494,100,Margherita Pizza,Main,1,160
+495,100,Garlic Bread,Side,1,530
+496,100,Pasta Alfredo,Main,1,410
+497,100,Farmhouse Pizza,Main,1,330
+498,101,Chicken Biryani,Main,0,370
+499,101,Chicken 65,Main,0,170
+500,101,Raita,Side,1,300
+501,101,Veg Biryani,Main,1,430
+502,102,Veg Hakka Noodles,Main,1,190
+503,102,Chilli Chicken,Main,0,290
+504,102,Spring Rolls,Main,1,200
+505,102,Momos,Main,1,140
+506,102,Fried Rice,Main,1,280
+507,103,Kadai Paneer,Main,1,200
+508,103,Chole Bhature,Main,1,210
+509,103,Butter Naan,Side,1,370
+510,103,Paneer Butter Masala,Main,1,150
+511,104,Butter Naan,Side,1,360
+512,104,Jeera Rice,Side,1,140
+513,104,Kadai Paneer,Main,1,350
+514,104,Paneer Butter Masala,Main,1,340
+515,104,Chole Bhature,Main,1,350
+516,105,Brownie,Dessert,1,190
+517,105,Kulfi,Dessert,1,210
+518,105,Cheesecake,Dessert,1,280
+519,105,Ice Cream Tub,Dessert,1,220
+520,106,Dal Makhani,Main,1,320
+521,106,Paneer Butter Masala,Main,1,180
+522,106,Butter Naan,Side,1,280
+523,106,Jeera Rice,Side,1,310
+524,106,Chole Bhature,Main,1,350
+525,107,Idli Vada,Main,1,160
+526,107,Masala Dosa,Main,1,80
+527,107,Rava Dosa,Main,1,210
+528,107,Filter Coffee,Beverage,1,200
+529,107,Uttapam,Main,1,80
+530,107,Pongal,Main,1,120
+531,108,Choco Lava Cake,Dessert,1,310
+532,108,Garlic Bread,Side,1,530
+533,108,Pasta Alfredo,Main,1,440
+534,108,Pepperoni Pizza,Main,0,420
+535,108,Farmhouse Pizza,Main,1,210
+536,109,Mutton Biryani,Main,0,270
+537,109,Chicken Biryani,Main,0,400
+538,109,Veg Biryani,Main,1,350
+539,109,Chicken 65,Main,0,360
+540,109,Egg Biryani,Main,0,360
+541,109,Raita,Side,1,430
+542,110,Rava Dosa,Main,1,110
+543,110,Uttapam,Main,1,110
+544,110,Pongal,Main,1,170
+545,110,Filter Coffee,Beverage,1,160
+546,111,Margherita Pizza,Main,1,300
+547,111,Choco Lava Cake,Dessert,1,520
+548,111,Garlic Bread,Side,1,310
+549,111,Farmhouse Pizza,Main,1,280
+550,111,Pepperoni Pizza,Main,0,260
+551,111,Pasta Alfredo,Main,1,280
+552,112,Raita,Side,1,450
+553,112,Veg Biryani,Main,1,310
+554,112,Chicken 65,Main,0,210
+555,112,Chicken Biryani,Main,0,300
+556,113,Masala Dosa,Main,1,190
+557,113,Idli Vada,Main,1,170
+558,113,Pongal,Main,1,120
+559,113,Rava Dosa,Main,1,140
+560,113,Filter Coffee,Beverage,1,190
+561,113,Uttapam,Main,1,120
+562,114,Farmhouse Pizza,Main,1,190
+563,114,Margherita Pizza,Main,1,480
+564,114,Pasta Alfredo,Main,1,290
+565,114,Choco Lava Cake,Dessert,1,210
+566,114,Garlic Bread,Side,1,180
+567,115,Dal Makhani,Main,1,210
+568,115,Butter Naan,Side,1,190
+569,115,Chole Bhature,Main,1,370
+570,115,Jeera Rice,Side,1,240
+571,115,Kadai Paneer,Main,1,260
+572,115,Paneer Butter Masala,Main,1,140
+573,116,Rava Dosa,Main,1,100
+574,116,Filter Coffee,Beverage,1,190
+575,116,Masala Dosa,Main,1,180
+576,116,Uttapam,Main,1,160
+577,116,Pongal,Main,1,80
+578,117,Egg Biryani,Main,0,420
+579,117,Veg Biryani,Main,1,150
+580,117,Mutton Biryani,Main,0,220
+581,117,Raita,Side,1,420
+582,118,Pongal,Main,1,140
+583,118,Uttapam,Main,1,90
+584,118,Filter Coffee,Beverage,1,60
+585,118,Rava Dosa,Main,1,90
+586,119,Brownie,Dessert,1,160
+587,119,Kulfi,Dessert,1,80
+588,119,Gulab Jamun,Dessert,1,100
+589,119,Cheesecake,Dessert,1,270
+590,120,Idli Vada,Main,1,200
+591,120,Rava Dosa,Main,1,60
+592,120,Filter Coffee,Beverage,1,150
+593,120,Uttapam,Main,1,120
+594,121,Kulfi,Dessert,1,80
+595,121,Cheesecake,Dessert,1,70
+596,121,Brownie,Dessert,1,210
+597,121,Rasmalai,Dessert,1,140
+598,121,Ice Cream Tub,Dessert,1,290
+599,121,Gulab Jamun,Dessert,1,190
+600,122,Paneer Butter Masala,Main,1,170
+601,122,Chole Bhature,Main,1,360
+602,122,Kadai Paneer,Main,1,290
+603,122,Butter Naan,Side,1,340
+604,122,Dal Makhani,Main,1,150
+605,123,Dal Makhani,Main,1,220
+606,123,Paneer Butter Masala,Main,1,160
+607,123,Kadai Paneer,Main,1,280
+608,123,Butter Naan,Side,1,180
+609,123,Jeera Rice,Side,1,170
+610,124,Chicken Burger,Main,0,240
+611,124,Cold Coffee,Beverage,1,160
+612,124,Sandwich,Main,1,110
+613,124,Veg Burger,Main,1,220
+614,125,Manchurian,Main,1,210
+615,125,Veg Hakka Noodles,Main,1,140
+616,125,Chilli Chicken,Main,0,120
+617,125,Spring Rolls,Main,1,110
+618,126,Rava Dosa,Main,1,90
+619,126,Filter Coffee,Beverage,1,100
+620,126,Pongal,Main,1,80
+621,126,Idli Vada,Main,1,180
+622,126,Masala Dosa,Main,1,140
+623,127,Paneer Butter Masala,Main,1,200
+624,127,Butter Naan,Side,1,260
+625,127,Chole Bhature,Main,1,290
+626,127,Dal Makhani,Main,1,310
+627,127,Kadai Paneer,Main,1,170
+628,128,Chilli Chicken,Main,0,200
+629,128,Momos,Main,1,230
+630,128,Veg Hakka Noodles,Main,1,150
+631,128,Fried Rice,Main,1,310
+632,128,Spring Rolls,Main,1,170
+633,129,Chole Bhature,Main,1,150
+634,129,Butter Naan,Side,1,290
+635,129,Kadai Paneer,Main,1,230
+636,129,Jeera Rice,Side,1,300
+637,129,Paneer Butter Masala,Main,1,220
+638,130,Veg Burger,Main,1,210
+639,130,Cold Coffee,Beverage,1,250
+640,130,French Fries,Side,1,140
+641,130,Sandwich,Main,1,150
+642,131,Mutton Biryani,Main,0,150
+643,131,Veg Biryani,Main,1,180
+644,131,Raita,Side,1,220
+645,131,Chicken 65,Main,0,290
+646,131,Egg Biryani,Main,0,220
+647,131,Chicken Biryani,Main,0,230
+648,132,Momos,Main,1,210
+649,132,Manchurian,Main,1,120
+650,132,Spring Rolls,Main,1,290
+651,132,Chilli Chicken,Main,0,160
+652,132,Fried Rice,Main,1,170
+653,133,Chicken Burger,Main,0,120
+654,133,Sandwich,Main,1,190
+655,133,Wrap,Main,1,160
+656,133,Veg Burger,Main,1,120
+657,134,Kadai Paneer,Main,1,340
+658,134,Dal Makhani,Main,1,190
+659,134,Jeera Rice,Side,1,240
+660,134,Chole Bhature,Main,1,170
+661,135,Filter Coffee,Beverage,1,130
+662,135,Rava Dosa,Main,1,150
+663,135,Pongal,Main,1,210
+664,135,Masala Dosa,Main,1,100
+665,135,Idli Vada,Main,1,220
